@@ -1,0 +1,684 @@
+[
+    {
+        "id": "12664039c995ef08",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "a7d53c79fedab4d8",
+        "type": "MySQLdatabase",
+        "name": "Local",
+        "host": "127.0.0.1",
+        "port": "3306",
+        "db": "mappa",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "f08e4d22c2fe39e1",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "416d0650d6b6927a",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "f47c20e6b31c6ecb",
+        "type": "ui-page",
+        "name": "Inserimento",
+        "ui": "f08e4d22c2fe39e1",
+        "path": "/inserisci",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "416d0650d6b6927a",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "be4988fc4308995a",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "f47c20e6b31c6ecb",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "9cbf6179530da9c3",
+        "type": "ui-page",
+        "name": "Consultazione",
+        "ui": "f08e4d22c2fe39e1",
+        "path": "/consultazione",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "416d0650d6b6927a",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "c1b634fcd7c50eb9",
+        "type": "ui-group",
+        "name": "Cosultazione",
+        "page": "9cbf6179530da9c3",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "f6bdd217b3421f2c",
+        "type": "ui_tab",
+        "name": "Mappa",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "a55460aa30f9742c",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "4a0ee877bcb4dfdd",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "f6bdd217b3421f2c",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "236b1e35359c8202",
+        "type": "inject",
+        "z": "12664039c995ef08",
+        "name": "",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "SELECT * from segnalazioni",
+        "x": 260,
+        "y": 360,
+        "wires": [
+            [
+                "58d773465381ff3a"
+            ]
+        ]
+    },
+    {
+        "id": "0977e5474cc7477c",
+        "type": "debug",
+        "z": "12664039c995ef08",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "5e603d708d4b8501",
+        "type": "ui-form",
+        "z": "12664039c995ef08",
+        "name": "Nuova segnalazione",
+        "group": "be4988fc4308995a",
+        "label": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "nome",
+                "key": "nome",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "categoria",
+                "key": "categoria",
+                "type": "dropdown",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "voto",
+                "key": "voto",
+                "type": "number",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "nota",
+                "key": "nota",
+                "type": "text",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "lat",
+                "key": "lat",
+                "type": "number",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "lon",
+                "key": "lon",
+                "type": "number",
+                "required": false,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "nome": "",
+            "categoria": "",
+            "voto": "",
+            "nota": "",
+            "lat": "",
+            "lon": ""
+        },
+        "payload": "",
+        "submit": "submit",
+        "cancel": "clear",
+        "resetOnSubmit": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "passthru": false,
+        "dropdownOptions": [
+            {
+                "dropdown": "categoria",
+                "value": "kebab",
+                "label": "kebab"
+            },
+            {
+                "dropdown": "categoria",
+                "value": "pizzeria",
+                "label": "pizzeria"
+            }
+        ],
+        "x": 200,
+        "y": 200,
+        "wires": [
+            [
+                "daad5a9032cdc3d2"
+            ]
+        ]
+    },
+    {
+        "id": "daad5a9032cdc3d2",
+        "type": "function",
+        "z": "12664039c995ef08",
+        "name": "function 1",
+        "func": "const d = msg.payload;\nconst lat = parseFloat(String(d.lat).replace(',', '.'));\nconst lon = parseFloat(String(d.lon).replace(',', '.'));\nconst voto = parseInt(d.voto, 10);\n\nif (isNaN(lat) || isNaN(lon) || !(voto >= 1 && voto <= 5)) {\n    node.warn(\"Dati non validi: \" + JSON.stringify(d));\n    return null;   // il messaggio si ferma qui\n}\n\nmsg.topic = \"INSERT INTO segnalazioni (nome, categoria, voto, nota, lat, lon) \" +\n            \"VALUES (?, ?, ?, ?, ?, ?)\";\nmsg.payload = [d.nome, d.categoria, voto, d.nota || \"\", lat, lon];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 260,
+        "wires": [
+            [
+                "7791b3dc0b7a397d",
+                "0977e5474cc7477c"
+            ]
+        ]
+    },
+    {
+        "id": "5e79a392d89b353a",
+        "type": "ui-event",
+        "z": "12664039c995ef08",
+        "ui": "f08e4d22c2fe39e1",
+        "name": "",
+        "x": 110,
+        "y": 440,
+        "wires": [
+            [
+                "93a9924cbf4e1b46",
+                "4e47683c66fa5d6b"
+            ]
+        ]
+    },
+    {
+        "id": "b163a029dd4d5673",
+        "type": "ui-table",
+        "z": "12664039c995ef08",
+        "group": "c1b634fcd7c50eb9",
+        "name": "",
+        "label": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "maxrows": 0,
+        "passthru": false,
+        "autocols": true,
+        "showSearch": true,
+        "deselect": true,
+        "selectionType": "none",
+        "columns": [],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "replace",
+        "className": "",
+        "x": 670,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "93a9924cbf4e1b46",
+        "type": "change",
+        "z": "12664039c995ef08",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "SELECT * from segnalazioni",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 310,
+        "y": 440,
+        "wires": [
+            [
+                "58d773465381ff3a"
+            ]
+        ]
+    },
+    {
+        "id": "3795b4fc10e31b8d",
+        "type": "ui-chart",
+        "z": "12664039c995ef08",
+        "group": "c1b634fcd7c50eb9",
+        "name": "",
+        "label": "chart",
+        "order": 9007199254740991,
+        "chartType": "bar",
+        "category": "topic.categoria",
+        "categoryType": "msg",
+        "xAxisLabel": "categoria",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "category",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 610,
+        "y": 740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4e47683c66fa5d6b",
+        "type": "change",
+        "z": "12664039c995ef08",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "SELECT categoria, ROUND(AVG(voto), 1) AS media FROM segnalazioni GROUP BY categoria",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 290,
+        "y": 640,
+        "wires": [
+            [
+                "0437ce5d697f0fbf"
+            ]
+        ]
+    },
+    {
+        "id": "0437ce5d697f0fbf",
+        "type": "mysql",
+        "z": "12664039c995ef08",
+        "mydb": "a7d53c79fedab4d8",
+        "name": "Mappa",
+        "x": 450,
+        "y": 700,
+        "wires": [
+            [
+                "3795b4fc10e31b8d"
+            ]
+        ]
+    },
+    {
+        "id": "58d773465381ff3a",
+        "type": "mysql",
+        "z": "12664039c995ef08",
+        "mydb": "a7d53c79fedab4d8",
+        "name": "Mappa",
+        "x": 470,
+        "y": 460,
+        "wires": [
+            [
+                "b163a029dd4d5673",
+                "115b6062a5c93632"
+            ]
+        ]
+    },
+    {
+        "id": "7791b3dc0b7a397d",
+        "type": "mysql",
+        "z": "12664039c995ef08",
+        "mydb": "a7d53c79fedab4d8",
+        "name": "Mappa",
+        "x": 550,
+        "y": 200,
+        "wires": [
+            [
+                "0977e5474cc7477c"
+            ]
+        ]
+    },
+    {
+        "id": "71fef387ebdf7cd5",
+        "type": "ui_worldmap",
+        "z": "12664039c995ef08",
+        "group": "4a0ee877bcb4dfdd",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "lat": "",
+        "lon": "",
+        "zoom": "",
+        "layer": "OSMG",
+        "cluster": "",
+        "maxage": "",
+        "usermenu": "hide",
+        "layers": "hide",
+        "panit": "false",
+        "panlock": "false",
+        "zoomlock": "false",
+        "hiderightclick": "true",
+        "coords": "none",
+        "showgrid": "false",
+        "showruler": "false",
+        "allowFileDrop": "false",
+        "path": "/worldmap",
+        "overlist": "DR,CO,RA,DN,HM",
+        "maplist": "OSMG,OSMC,EsriC,EsriS,EsriT,EsriDG,UKOS",
+        "mapname": "",
+        "mapurl": "",
+        "mapopt": "",
+        "mapwms": false,
+        "x": 800,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "115b6062a5c93632",
+        "type": "function",
+        "z": "12664039c995ef08",
+        "name": "function 2",
+        "func": "const marker = msg.payload.map(r => ({\n    payload: {\n        name: \"seg-\" + r.id,          // unico, altrimenti i marker si sovrascrivono\n        lat: Number(r.lat),            // MySQL restituisce i DECIMAL come testo\n        lon: Number(r.lon),\n        layer: r.categoria,            // un livello per categoria\n        popup: \"<b>\" + r.nome + \"</b><br>\" + r.categoria + \" - voto \" + r.voto\n    }\n}));\nreturn [marker];                    // un messaggio per ogni elemento",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 540,
+        "wires": [
+            [
+                "71fef387ebdf7cd5"
+            ]
+        ]
+    }
+]
